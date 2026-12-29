@@ -76,7 +76,7 @@ msgid "No webcams available in this category"
 msgstr "Er zijn geen webcams beschikbaar in deze categorie"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Select a category ({} available)"
 msgstr "Selecteer een categorie ({} beschikbaar)"

@@ -20,7 +20,7 @@ msgid "Buffer size (KB)"
 msgstr "Puffergröße (KB)"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Category-based Webcams"
 msgstr "Kategoriebasierte Webcams"
