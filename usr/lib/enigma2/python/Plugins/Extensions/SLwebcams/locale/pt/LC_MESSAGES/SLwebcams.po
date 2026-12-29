@@ -76,7 +76,7 @@ msgid "No webcams available in this category"
 msgstr "Nenhuma webcam disponível nesta categoria"
 
 msgid "Save"
-msgstr "Salvar"
+msgstr "Guardar"
 
 msgid "Select a category ({} available)"
 msgstr "Selecione uma categoria ({} disponível)"

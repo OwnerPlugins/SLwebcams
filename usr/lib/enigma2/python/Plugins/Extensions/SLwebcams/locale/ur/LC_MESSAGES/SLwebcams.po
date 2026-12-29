@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-07-02 19:36+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Urdu\n"
-"Language: ur\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-07-02 19:36+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Urdu\nLanguage: ur\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 # SLwebcams translations
 # Copyright (C) 2026 Lululla Team
@@ -49,7 +41,7 @@ msgid "Error opening player: %s"
 msgstr "پلیئر کھولنے میں خرابی: %s"
 
 msgid "Found %d countries in %s"
-msgstr "%s میں %d ممالک ملے"
+msgstr ""
 
 msgid "Found %d webcams"
 msgstr "%d ویب کیمز ملے"
